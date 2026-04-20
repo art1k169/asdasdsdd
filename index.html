@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Walker Sim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div id="ui-overlay">
+        <div id="map-container">
+            <h3>Выберите область и точку старта</h3>
+            <div id="map"></div>
+            <button id="start-btn">Запустить симуляцию</button>
+        </div>
+    </div>
+    <div id="game-container"></div>
+    <div id="instructions">WASD — Ходить | Мышь — Обзор | ESC — Выход</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
